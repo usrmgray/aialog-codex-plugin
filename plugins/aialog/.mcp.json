@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "aialog": {
+      "command": "node",
+      "args": ["./mcp/launch.mjs"],
+      "cwd": ".",
+      "tool_timeout_sec": 300
+    }
+  }
+}

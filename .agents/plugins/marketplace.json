@@ -1,0 +1,20 @@
+{
+  "name": "aialog-plugins",
+  "interface": {
+    "displayName": "AIALOG Plugins"
+  },
+  "plugins": [
+    {
+      "name": "aialog",
+      "source": {
+        "source": "local",
+        "path": "./plugins/aialog"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

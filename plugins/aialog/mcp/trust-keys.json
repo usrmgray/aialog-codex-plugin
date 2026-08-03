@@ -1,0 +1,8 @@
+{
+  "receiptPublicKeys": {
+    "f5d2ccae25edce75de2438e268a0ca84e605c2404589a5aa5a8f96f763e3e867": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAlVC0ZjKLQd/hyS7bPX57fybbV8I6c1lF7q21Xm6wKj8=\n-----END PUBLIC KEY-----\n"
+  },
+  "attestationPublicKeys": {
+    "f9a6de0ab7ada358ab8410660188a9f3a407c5fa7f0a01bf76c305e77c41a7b8": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA+SPBJd+dYj2OVxcQFztnb8itfoFAk8QF4rmBb4k67Ww=\n-----END PUBLIC KEY-----\n"
+  }
+}

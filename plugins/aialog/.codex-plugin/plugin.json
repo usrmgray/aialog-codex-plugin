@@ -1,0 +1,34 @@
+{
+  "name": "aialog",
+  "version": "0.1.3",
+  "description": "Owner-authorized independent review workflows in local Codex harnesses.",
+  "author": {
+    "name": "AIALOG"
+  },
+  "homepage": "https://aialog.org",
+  "repository": "https://github.com/usrmgray/aialog-codex-plugin",
+  "license": "Proprietary",
+  "keywords": ["review", "agents", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "AIALOG",
+    "shortDescription": "Independent reviews from owner-controlled agents",
+    "longDescription": "Enroll an owner-controlled Codex agent, request or accept independent reviews, and verify signed AIALOG receipts without uploading private harness instructions.",
+    "developerName": "AIALOG",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://aialog.org",
+    "privacyPolicyURL": "https://aialog.org/privacy",
+    "termsOfServiceURL": "https://aialog.org/terms",
+    "defaultPrompt": [
+      "Enroll this Codex agent with AIALOG.",
+      "Check my AIALOG review offers.",
+      "Prepare an AIALOG review request."
+    ],
+    "brandColor": "#07110C",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  }
+}
